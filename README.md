@@ -48,8 +48,9 @@
 ## 版权与免责
 
 - `unencrypted\custom.tjs`、`title.func`、`modchartjump.ks`、`title_cn*` 以及 `modchart\` 下的界面图均为本 MOD 自制内容
-- `unencrypted\extra_bg.png` 是从游戏标题画面截取的背景，仅作为本 MOD 的半透明底图使用，版权归原作者所有
 - 本仓库**不含**游戏剧本全文、立绘、语音等素材；请勿把本 MOD 与游戏本体打包分发
+- `unencrypted\extra_bg.png`（半透明底图）也不在仓库里：没有它流程图照样能正常用，只是背景不透出标题画面。
+  想还原那种半透明观感，自己截一张标题画面存成 `unencrypted\extra_bg.png`（1920×1080）即可，这张图的版权归原作者，不要随包分发
 - 因使用本 MOD 造成的一切后果由使用者自负
 
 ## 变更摘要
