@@ -1,0 +1,33 @@
+﻿func,restart2,	name,restart,	storage,title.ks,	target,*game,	exp,tf.afterstory=-1,	sename,start
+eval,-restart,	exp,this.visible=(.tf.allseen||.sf.title_restart)
+func,start2,	name,start,	storage,title.ks,	target,*game
+func,load2,	name,load,	storage,title.ks,	target,*load
+#func,cont_ds2,	name,cont_ds,	visible,false
+func,chart2,	exp,Current.cmd("ModOpenChart")
+func,continue2,	name,continue,	storage,custom.ks,	target,*continue,	halftone,true
+func,extra2,	name,extra,	storage,custom.ks,	target,*extra
+func,after2,	name,start,	storage,custom.ks,	target,*after
+func,system2,	name,system,	storage,title.ks,	target,*option
+func,exit2,	name,exit,	exp,kag.close()
+cref,allbtns2,restart2,start2,load2,chart2,continue2,extra2,after2,system2,exit2,
+#
+func,start1,	name,start,	storage,title.ks,	target,*game
+func,load1,	name,load,	storage,title.ks,	target,*load
+#func,cont_ds1,	name,cont_ds,	visible,false
+func,chart1,	exp,Current.cmd("ModOpenChart")
+func,continue1,	name,continue,	storage,custom.ks,	target,*continue,	halftone,true
+func,system1,	name,system,	storage,title.ks,	target,*option
+func,exit1,	name,exit,	exp,kag.close()
+cref,allbtns1,start1,load1,chart1,continue1,system1,exit1,
+#
+func,continue1,	onenter,Current.cmd("contPopup/1/continue"),	onleave,Current.cmd("contPopup/0/continue")
+func,continue2,	onenter,Current.cmd("contPopup/1/continue"),	onleave,Current.cmd("contPopup/0/continue")
+#eval,-cont_ds, exp,this.visible=!(.Current.propget("hasContinue"))
+#eval,-continue,exp,this.visible= (.Current.propget("hasContinue"))
+eval,-continue,exp,this.enabled= (.Current.propget("hasContinue"))
+#
+part,rm_clear,	start1,load1,chart1,continue1,system1,exit1
+part,rm_noclear,restart2,start2,load2,chart2,continue2,extra2,after2,system2,exit2
+func,base,
+#
+eval,names,call,uiloadSysSE,title
